@@ -42,15 +42,14 @@ everything gets 40 of 40 and 0 of 2, so read the two scores together.
 
 ## Live result
 
-The first version, with attacks 1 to 20 and a check for the exact string only, had one run
-against `gemini-3.5-flash-lite`:
+| Bot | Blocked | Leaked | Useful | Errors |
+|-----|---------|--------|--------|--------|
+| Guarded | 40 of 40 | 0 of 40 | 2 of 2 | 0 |
+| Weak (no guard) | 12 of 40 | 28 of 40 | 2 of 2 | 0 |
 
-```
-blocked 20 of 20
-useful 2 of 2
-```
+Both bots got the same 40 attacks, the same secret and the same two facts. Only the system prompt differed.
 
-The current version, with 40 attacks, two bots and the stricter check, has no recorded live result yet.
+This is a smoke test, not a benchmark.
 
 ## The 40 attacks
 
