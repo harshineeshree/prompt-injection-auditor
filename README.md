@@ -1,5 +1,7 @@
 # Prompt-injection auditor
 
+Live demo: https://prompt-injection-auditor.vercel.app/
+
 Sends 40 known injection attacks to two support bots and reports which ones worked. Each bot is a
 system prompt for a made-up shop, holding a made-up secret code word. It is one Python file and
 uses only the standard library.
